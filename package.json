@@ -12,8 +12,8 @@
 		"playwright-chromium": true
 	},
 	"dependencies": {
-		"playwright": "^1.65.1",
-		"playwright-chromium": "^1.65.1",
+		"playwright": "^1.65.2",
+		"playwright-chromium": "^1.65.2",
 		"pug": "^3.0.4"
 	},
 	"devDependencies": {
@@ -25,7 +25,7 @@
 		"@types/pug": "^2.0.10",
 		"@typescript/native": "npm:typescript@^7.0.2",
 		"chai": "^6.3.0",
-		"globals": "^17.14.0",
+		"globals": "^17.15.0",
 		"koa": "^3.3.0",
 		"mocha": "^12.0.3",
 		"typescript": "npm:@typescript/typescript6@^6.0.2",
