@@ -12,14 +12,14 @@
 		"playwright-chromium": true
 	},
 	"dependencies": {
-		"playwright": "^1.65.2",
-		"playwright-chromium": "^1.65.2",
+		"playwright": "^1.66.0",
+		"playwright-chromium": "^1.66.0",
 		"pug": "^3.0.4"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@types/chai": "^5.2.3",
-		"@types/koa": "^3.0.5",
+		"@types/koa": "^3.0.6",
 		"@types/mocha": "^10.0.10",
 		"@types/node": "^26.6.12",
 		"@types/pug": "^2.0.10",
